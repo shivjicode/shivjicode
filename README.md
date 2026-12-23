@@ -10,7 +10,7 @@ I recently completed a Data Analytics internship at WsCube Tech, where I worked 
 
 Technical Skills
 
-- Data Analysis:** SQL, Python, Pandas, NumPy, Statistics
+- Data Analysis: SQL, Python, Pandas, NumPy, Statistics
 - Data Visualization: Power BI, Advanced Excel, DAX
 - Databases: MySQL
 - Data Transformation: Power Query, Data Cleaning, EDA
