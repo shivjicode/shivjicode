@@ -17,11 +17,6 @@ Technical Skills
 - Automation: Google Sheets, Google Apps Script
 - Currently Learning: Google BigQuery
 
-Featured Projects
-
-- Global Fashion Retail Analytics – 6.4M+ transactions
-- Apollo Hospitals Appointment Analysis
-- Swiggy SQL Case Study
 
 Career Goal
 
